@@ -1,0 +1,6 @@
+{
+  "name": "IntelliDetect Pro",
+  "description": "A high-performance, real-time object detection system using TensorFlow.js COCO-SSD with professional monitoring tools.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
